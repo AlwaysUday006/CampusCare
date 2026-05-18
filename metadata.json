@@ -1,0 +1,8 @@
+{
+  "name": "Student Complaint Registration & Tracking Portal",
+  "description": "A portal for students to register complaints, track status, and for admins to manage them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
